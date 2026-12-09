@@ -76,8 +76,5 @@ The book cover is implemented in `book_app/static/book.html` with HTML and CSS a
 The program for designing book front cover page using HTML and CSS is completed successfully.
 
 
-```powershell
-..\env1\Scripts\Activate.ps1
-python manage.py runserver
-```
+
 
