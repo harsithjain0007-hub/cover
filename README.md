@@ -8,12 +8,29 @@ To design a book front cover using HTML and CSS and serve the page from a Django
 
 ## DESIGN STEPS
 
-1. Create the Django project and the `book_app` application.
-2. Add `book_app` to `INSTALLED_APPS` and configure its `static` directory in `bookcover/settings.py`.
-3. Create `book_app/static/book.html` and build the cover with a title, subtitle, author name, and decorative landscape.
-4. Use CSS gradients and shapes for the sky, sun, and mountain layers, with responsive sizing for smaller screens.
-5. Run the Django development server and view the page at `/static/book.html`.
-6. Add the program and the rendered cover image to this README.
+### Step 1:
+Create a Django Admin project.
+
+### Step 2:
+Create an app in the Django interface.
+
+### Step 3:
+Create a folder named 'static' in the app folder.
+
+### Step 4:
+Create a new HTML file in the static folder.
+
+### Step 5:
+Write the HTML code with relevant CSS properties.
+
+### Step 6:
+Choose the appropriate style and color scheme.
+
+### Step 7:
+Insert the images in their appropriate places.
+
+### Step 8:
+Publish the website in the LocalHost.
 
 ## PROGRAM
 
