@@ -2,6 +2,19 @@
 
 **Date:** 09 December 2026
 
+## AIM
+
+To design a book front cover using HTML and CSS and serve the page from a Django project.
+
+## DESIGN STEPS
+
+1. Create the Django project and the `book_app` application.
+2. Add `book_app` to `INSTALLED_APPS` and configure its `static` directory in `bookcover/settings.py`.
+3. Create `book_app/static/book.html` and build the cover with a title, subtitle, author name, and decorative landscape.
+4. Use CSS gradients and shapes for the sky, sun, and mountain layers, with responsive sizing for smaller screens.
+5. Run the Django development server and view the page at `/static/book.html`.
+6. Add the program and the rendered cover image to this README.
+
 ## PROGRAM
 
 The book cover is implemented in `book_app/static/book.html` with HTML and CSS and served by the Django static files app. The complete source follows:
@@ -38,7 +51,9 @@ The book cover is implemented in `book_app/static/book.html` with HTML and CSS a
 
 ## OUTPUT
 
-Run the development server and open `http://127.0.0.1:8000/static/book.html` to view the result. The current artwork is drawn with CSS; the tutorial’s personal portrait and background images can be added when supplied.
+![The Art of Becoming book cover](book_app/static/book_cover.svg)
+
+Run the development server and open `http://127.0.0.1:8000/static/book.html` to view the result. The cover artwork is drawn with CSS, so it does not require separate image assets.
 
 ## RESULT
 
@@ -52,3 +67,4 @@ Activate the `env1` environment, change to this repository, and run:
 ..\env1\Scripts\Activate.ps1
 python manage.py runserver
 ```
+

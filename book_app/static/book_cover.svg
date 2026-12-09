@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="650" viewBox="0 0 620 650" role="img" aria-labelledby="title desc">
+  <title id="title">The Art of Becoming — book cover</title>
+  <desc id="desc">A literary cover with a golden sun above layered green mountain silhouettes.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0.2" y2="1"><stop stop-color="#244943"/><stop offset=".55" stop-color="#507361"/><stop offset="1" stop-color="#b09b72"/></linearGradient>
+    <linearGradient id="mountain" x2=".8" y2="1"><stop stop-color="#405c4e"/><stop offset="1" stop-color="#172c2b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#edc77d" stop-opacity=".55"/><stop offset="1" stop-color="#edc77d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="620" height="650" fill="url(#sky)"/>
+  <circle cx="474" cy="183" r="166" fill="url(#glow)"/>
+  <circle cx="474" cy="183" r="69" fill="#e5bd78"/>
+  <path d="M0 420 105 322 180 374 298 246 384 348 487 222 620 348V650H0Z" fill="url(#mountain)"/>
+  <path d="m0 502 133-115 96 76 116-94 101 88 87-74 87 64v203H0Z" fill="#203d39" opacity=".88"/>
+  <path d="M56 104h225" stroke="#d4ae6b" stroke-width="2"/>
+  <text x="56" y="88" fill="#f5f0e6" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3.2">A FIELD GUIDE TO FINDING YOUR WAY</text>
+  <text x="54" y="425" fill="#f5f0e6" font-family="Georgia,serif" font-size="66" font-weight="600">The Art of</text>
+  <text x="54" y="493" fill="#f0c992" font-family="Georgia,serif" font-size="70" font-style="italic">Becoming</text>
+  <text x="58" y="531" fill="#f5f0e6" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">SMALL STEPS TOWARD A MORE MEANINGFUL LIFE</text>
+  <text x="58" y="605" fill="#f5f0e6" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">YOUR NAME</text>
+</svg>
