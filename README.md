@@ -70,15 +70,11 @@ The book cover is implemented in `book_app/static/book.html` with HTML and CSS a
 
 ![The Art of Becoming book cover](book_app/static/book_cover.svg)
 
-Run the development server and open `http://127.0.0.1:8000/static/book.html` to view the result. The cover artwork is drawn with CSS, so it does not require separate image assets.
 
 ## RESULT
 
-A responsive book cover design served from Django.
+The program for designing book front cover page using HTML and CSS is completed successfully.
 
-## RUN
-
-Activate the `env1` environment, change to this repository, and run:
 
 ```powershell
 ..\env1\Scripts\Activate.ps1
